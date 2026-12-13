@@ -1,0 +1,5 @@
+product_name,brand,sku,product_identifier,category,description,price,source_website,source_url
+"Apple iPhone 15 Pro (256 GB) - Natural Titanium, Factory Unlocked",Apple Inc.,AMZ-IP15P-256-TI,0195949018992,Smartphones,"Apple iPhone 15 Pro smartphone with A17 Pro chip, 6.1-inch Super Retina XDR display, 256GB storage",999.00,amazon.com,https://www.amazon.com/dp/B0CM5K21
+"Sony WH-1000XM5 Wireless Noise Canceling Headphones - Black",Sony Corporation,AMZ-SNY-XM5-BLK,0027242923232,Audio,"Industry leading noise canceling wireless over-ear headphones with 30-hour battery life",348.00,amazon.com,https://www.amazon.com/dp/B09XS7JWHH
+"Samsung Galaxy S24 Ultra 5G 512GB Titanium Gray",Samsung Electronics,AMZ-SGS24U-512,0887276819013,Smartphones,"Samsung Galaxy S24 Ultra AI smartphone with S Pen, 6.8 inch QHD+ display, 12GB RAM, 512GB storage",1299.99,amazon.com,https://www.amazon.com/dp/B0CMDR12
+"Apple MacBook Air 13-inch M3 Chip 16GB RAM 512GB SSD Midnight",Apple,AMZ-MBA13-M3-512,0195949112233,Laptops,"Apple MacBook Air 13.6 inch laptop with M3 processor, 16GB unified memory, 512GB SSD",1449.00,amazon.com,https://www.amazon.com/dp/B0CX23V2

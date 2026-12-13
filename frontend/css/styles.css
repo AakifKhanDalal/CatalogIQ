@@ -1,0 +1,37 @@
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  flex-shrink: 0;
+}
+
+.sidebar .nav-link {
+  border-radius: 6px;
+  font-size: 0.92rem;
+  transition: background-color 0.15s ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  background-color: #0dcaf0 !important;
+  color: #111 !important;
+  font-weight: 600;
+}
+
+.spec-badge {
+  display: inline-block;
+  background: #e9ecef;
+  color: #212529;
+  font-size: 0.75rem;
+  padding: 2px 7px;
+  border-radius: 4px;
+  margin: 1px 2px;
+}
+
+.tier-VERY_HIGH { background-color: #198754; color: #fff; }
+.tier-HIGH { background-color: #0d6efd; color: #fff; }
+.tier-MANUAL_REVIEW { background-color: #ffc107; color: #000; }
+.tier-LOW { background-color: #6c757d; color: #fff; }

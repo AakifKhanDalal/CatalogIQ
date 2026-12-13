@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+  <product>
+    <product_name>Samsung Galaxy S24 Ultra 512 GB Titanium Gray Unlocked</product_name>
+    <brand>Samsung</brand>
+    <sku>WMT-55192011</sku>
+    <product_identifier>887276819013</product_identifier>
+    <category>Smartphones</category>
+    <description>Samsung Galaxy S24 Ultra 6.8 in display 12GB RAM 512GB Titanium Gray</description>
+    <price>1249.00</price>
+    <source_website>walmart.com</source_website>
+    <source_url>https://www.walmart.com/ip/55192011</source_url>
+    <attributes>
+      <storage>512GB</storage>
+      <ram>12GB</ram>
+      <color>Titanium Gray</color>
+    </attributes>
+  </product>
+  <product>
+    <product_name>Dell XPS 15 9530 Laptop 15.6 inch Intel Core i7 32GB RAM 1TB SSD</product_name>
+    <brand>Dell Technologies</brand>
+    <sku>WMT-99812044</sku>
+    <product_identifier>884116421191</product_identifier>
+    <category>Laptops</category>
+    <description>Dell XPS 15 laptop with 32GB DDR5 memory and 1TB NVMe SSD</description>
+    <price>1799.00</price>
+    <source_website>walmart.com</source_website>
+    <source_url>https://www.walmart.com/ip/99812044</source_url>
+  </product>
+</catalog>

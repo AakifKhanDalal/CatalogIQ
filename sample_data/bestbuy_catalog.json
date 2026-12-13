@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "product_name": "Apple - iPhone 15 Pro 256GB - Natural Titanium (Unlocked)",
+      "brand": "Apple",
+      "sku": "BBY-6525421",
+      "product_identifier": "195949018992",
+      "category": "Cell Phones",
+      "description": "6.1 inch OLED display, A17 Pro chip, 256 GB internal memory, Natural Titanium finish.",
+      "price": 989.99,
+      "source_website": "bestbuy.com",
+      "source_url": "https://www.bestbuy.com/site/6525421.p",
+      "attributes": { "storage": "256GB", "color": "Natural Titanium" }
+    },
+    {
+      "product_name": "Apple - iPhone 15 Pro 128GB - Natural Titanium (Unlocked)",
+      "brand": "Apple",
+      "sku": "BBY-6525420",
+      "product_identifier": "195949018985",
+      "category": "Cell Phones",
+      "description": "6.1 inch OLED display, A17 Pro chip, 128 GB internal memory, Natural Titanium finish.",
+      "price": 899.99,
+      "source_website": "bestbuy.com",
+      "source_url": "https://www.bestbuy.com/site/6525420.p",
+      "attributes": { "storage": "128GB", "color": "Natural Titanium" }
+    },
+    {
+      "product_name": "Sony WH1000XM5 Over-the-Ear Noise Cancelling Wireless Headphones Black",
+      "brand": "Sony",
+      "sku": "BBY-6505727",
+      "product_identifier": "027242923232",
+      "category": "Headphones",
+      "description": "Wireless Bluetooth noise cancelling headphones in Black.",
+      "price": 329.99,
+      "source_website": "bestbuy.com",
+      "source_url": "https://www.bestbuy.com/site/6505727.p"
+    }
+  ]
+}
